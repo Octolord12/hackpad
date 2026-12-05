@@ -1,11 +1,13 @@
-Part,Type,Qty,Unit price,Source
-Seeed XIAO RP2040,Part,1,0,Hack Club kit
-MX-style switch,Part,4,0,Hack Club kit
-White blank DSA keycap,Part,4,0,Hack Club kit
-EC11E rotary encoder,Part,1,0,Hack Club kit
-M3x16mm screw,Part,4,0,Hack Club kit
-M3 heatset insert,Part,4,0,Hack Club kit
-Custom PCB,Part,1,,JLCPCB (card grant)
-Top plate,Printed,1,,3D printed
-Bottom plate,Printed,1,,3D printed
-Encoder knob,Printed,1,,3D printed
+Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes
+Seeed XIAO RP2040,Part,1,0.00,0.00,https://hackpad.hackclub.com/parts,Hack Club kit,Grant,Included in Hackpad kit
+MX-style switch,Part,4,0.00,0.00,https://hackpad.hackclub.com/parts,Hack Club kit,Grant,Included in Hackpad kit
+White blank DSA keycap,Part,4,0.00,0.00,https://hackpad.hackclub.com/parts,Hack Club kit,Grant,Included in Hackpad kit
+EC11E rotary encoder,Part,1,0.00,0.00,https://hackpad.hackclub.com/parts,Hack Club kit,Grant,Included in Hackpad kit
+M3x16mm screw,Part,4,0.00,0.00,https://hackpad.hackclub.com/parts,Hack Club kit,Grant,Included in Hackpad kit
+"M3 heatset insert (5mm long, 4mm OD)",Part,4,0.00,0.00,https://hackpad.hackclub.com/parts,Hack Club kit,Grant,Included in Hackpad kit
+"Custom PCB (73x68mm, 2-layer)",PCB,1,2.00,2.00,https://jlcpcb.com,JLCPCB,Grant,"JLCPCB 5-piece minimum order, from $2"
+PCB shipping (estimate),Shipping,1,0.00,0.00,https://jlcpcb.com,JLCPCB,Grant,Estimate - update from the cart at checkout
+Top plate,3D printed,1,0.00,0.00,,Own printer,Already own,Printed on own Bambu Lab printer
+Bottom plate,3D printed,1,0.00,0.00,,Own printer,Already own,Printed on own Bambu Lab printer
+Encoder knob,3D printed,1,0.00,0.00,,Own printer,Already own,Printed on own Bambu Lab printer
+Total,,,,2.00,,,,
