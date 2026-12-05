@@ -81,3 +81,7 @@ Not built yet. The firmware has not been compiled or flashed, and the case has n
 ## PCB
 
 ![Routed PCB](images/pcb_traces_routed.jpg)
+
+
+
+Onshape Link: https://cad.onshape.com/documents/9deaeafd49d0d92dea7dc3bf/w/c5a7f1da97fe3f86309f39b7/e/1deb97cffc045483355540c8?renderMode=0&uiState=6b13ab6903bedef15a66119b
