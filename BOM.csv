@@ -5,9 +5,9 @@ White blank DSA keycap,Part,4,0.00,0.00,https://hackpad.hackclub.com/parts,Hack 
 EC11E rotary encoder,Part,1,0.00,0.00,https://hackpad.hackclub.com/parts,Hack Club kit,Grant,Included in Hackpad kit
 M3x16mm screw,Part,4,0.00,0.00,https://hackpad.hackclub.com/parts,Hack Club kit,Grant,Included in Hackpad kit
 "M3 heatset insert (5mm long, 4mm OD)",Part,4,0.00,0.00,https://hackpad.hackclub.com/parts,Hack Club kit,Grant,Included in Hackpad kit
-"Custom PCB (73x68mm, 2-layer)",PCB,1,2.00,2.00,https://jlcpcb.com,JLCPCB,Grant,"JLCPCB 5-piece minimum order, from $2"
-PCB shipping (estimate),Shipping,1,0.00,0.00,https://jlcpcb.com,JLCPCB,Grant,Estimate - update from the cart at checkout
+"Custom PCB (73x68mm, 2-layer)",PCB,1,4.00,4.00,https://jlcpcb.com,JLCPCB,Grant,"JLCPCB quote: 5 pcs, 2-layer, 73x68mm, 1.6mm, OSP, 2-day build"
+PCB shipping (UPS Express Saver to US),Shipping,1,25.51,25.51,https://jlcpcb.com,JLCPCB,Grant,"JLCPCB shipping estimate, 2-4 business days"
 Top plate,3D printed,1,0.00,0.00,,Own printer,Already own,Printed on own Bambu Lab printer
 Bottom plate,3D printed,1,0.00,0.00,,Own printer,Already own,Printed on own Bambu Lab printer
 Encoder knob,3D printed,1,0.00,0.00,,Own printer,Already own,Printed on own Bambu Lab printer
-Total,,,,2.00,,,,
+Total,,,,29.51,,,,
